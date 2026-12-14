@@ -1,6 +1,8 @@
 # Geopolitical Forecasting with Deep Learning
 
-HPC-based deep learning pipeline for short-term geopolitical forecasting with GDELT.
+Portfolio documentation of an exploratory HPC-based deep learning forecasting experiment with GDELT and CSC Puhti.
+
+> **Artifact status:** This repository currently documents the experiment. Source, notebooks, sample data and result directories are placeholders; the full experiment is not independently reproducible from this checkout. See [reproducibility status](REPRODUCIBILITY.md).
 
 ## Overview
 
@@ -55,7 +57,7 @@ The main result of the project is that the **focused regional GRU setup outperfo
 
 This suggests that, for this problem, **task alignment, subset relevance, and structure mattered more than raw data volume alone**.
 
-A fuller comparison summary is provided in the `results/` folder.
+The finding is reported in the methodology and presentation; the `results/` subdirectories currently contain placeholders, not independently inspectable numerical outputs. Model architecture and data representation both vary across conditions, so the comparison cannot isolate the effect of dataset size.
 
 ## What This Repository Demonstrates
 
@@ -71,20 +73,18 @@ A fuller comparison summary is provided in the `results/` folder.
 
 ```text
 .
-├── data/               # sample data and data notes
+├── data/               # data notes and sample placeholder
 ├── docs/               # methodology and technical notes
-├── notebooks/          # cleaned demo notebooks
-├── results/            # figures, tables, and representative outputs
+├── notebooks/          # notebook placeholder
+├── results/            # result placeholders
 ├── slides/             # presentation materials
-└── src/                # reusable pipeline scripts
+└── src/                # pipeline directory placeholders
 ```
 ## How to Navigate This Repo
 
 - Start with **`docs/methodology.md`** for the project logic and workflow
 - Check **`slides/`** for the presentation version of the project
-- See **`results/`** for model comparison artifacts
-- Explore **`notebooks/`** for cleaned demonstration notebooks
-- Use **`src/`** for reusable code components
+- See [REPRODUCIBILITY.md](REPRODUCIBILITY.md) for missing artifacts and required verification.
 
 ## Reproducibility
 
@@ -93,8 +93,8 @@ This repository is presented as a **portfolio and research-engineering demonstra
 The full experiment required HPC-scale storage and compute resources on CSC Puhti. For that reason:
 
 - large raw datasets are **not** stored in this repository
-- only lightweight samples and documentation are included
-- the repo focuses on pipeline structure, methodology, modeling logic, and representative outputs
+- documentation and a presentation are included; sample data, scripts, notebooks and numeric result artifacts remain to be added after review
+- the repo currently documents methodology and modeling logic rather than supplying a runnable pipeline
 
 ## Limitations
 
